@@ -1,3 +1,6 @@
-Welcome to the About wiki!
+### Home
 
-This is a a test .
+
+## Welcome to the About wiki!
+
+# This is a a test .
